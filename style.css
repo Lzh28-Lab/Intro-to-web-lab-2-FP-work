@@ -1,0 +1,714 @@
+/* General page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7f2;
+    color: #26352f;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #153b35;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f3d58a;
+}
+
+/* Welcome section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: #34745b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #5c6962;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    width: 48%;
+    max-width: 520px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #216a4a;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #174d36;
+}
+
+/* Featured events */
+.events-section {
+    background-color: white;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.events-section h2,
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #5c6962;
+    margin-bottom: 35px;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    text-align: left;
+}
+
+.event-card {
+    background-color: #f8f7f2;
+    border: 1px solid #e1e5df;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.event-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.event-card h3 {
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    color: #5c6962;
+    margin-bottom: 18px;
+}
+
+.event-card a {
+    color: #216a4a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Bottom call to action */
+.cta {
+    text-align: center;
+    padding: 55px 8%;
+}
+
+.cta p {
+    color: #5c6962;
+    margin-bottom: 22px;
+}
+
+/* Footer */
+.footer {
+    background-color: #153b35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+    .events-section {
+        padding: 45px 6%;
+    }
+}
+
+.services-hero {
+    padding: 60px 8% 45px;
+    text-align: center;
+}
+
+.services-hero h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.services-intro {
+    color: #5c6962;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Support topics */
+.support-section,
+.hours-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.support-section {
+    background-color: white;
+}
+
+.support-section h2,
+.hours-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.support-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    text-align: left;
+}
+
+.support-card {
+    background-color: #f8f7f2;
+    border: 1px solid #e1e5df;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.support-card h3 {
+    margin-bottom: 12px;
+}
+
+.support-card p {
+    color: #5c6962;
+}
+
+/* Service hours table */
+.table-wrapper {
+    overflow-x: auto;
+    border: 1px solid #e1e5df;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.hours-table caption {
+    position: absolute;
+    left: -9999px;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e1e5df;
+}
+
+.hours-table thead th {
+    background-color: #153b35;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.hours-table tbody th {
+    color: #153b35;
+}
+
+.hours-table tbody tr:nth-child(even) {
+    background-color: #f8f7f2;
+}
+
+.hours-table tbody tr:hover {
+    background-color: #eef3ee;
+}
+
+.hours-table tbody tr:last-child th,
+.hours-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.hours-note {
+    margin-top: 18px;
+    color: #5c6962;
+    font-size: 14px;
+}
+
+/* Services page - smaller screens */
+@media (max-width: 900px) {
+    .support-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .services-hero {
+        padding: 45px 6% 30px;
+    }
+
+    .services-hero h1 {
+        font-size: 32px;
+    }
+
+    .support-section,
+    .hours-section {
+        padding: 45px 6%;
+    }
+
+    .support-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hours-table th,
+    .hours-table td {
+        padding: 12px 14px;
+        white-space: nowrap;
+    }
+}
+
+
+/* ===================== Contact page ===================== */
+
+/* Intro (same pattern as the services intro) */
+.contact-hero {
+    padding: 60px 8% 45px;
+    text-align: center;
+}
+
+.contact-hero h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.contact-intro {
+    color: #5c6962;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Contact details (same pattern as Featured Events) */
+.contact-info-section {
+    background-color: white;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.contact-info-section h2,
+.contact-form-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.contact-info-section .event-card p {
+    margin-bottom: 8px;
+}
+
+.contact-info-section .event-card small {
+    display: block;
+    color: #7a867f;
+    font-size: 13px;
+}
+
+.contact-tip {
+    max-width: 650px;
+    margin: 30px auto 0;
+    background-color: #eef3ee;
+    border-left: 4px solid #216a4a;
+    border-radius: 8px;
+    padding: 16px 20px;
+    text-align: left;
+}
+
+.contact-tip strong {
+    color: #153b35;
+}
+
+.contact-tip p {
+    color: #5c6962;
+    margin-top: 4px;
+}
+
+/* Form */
+.contact-form-section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.contact-form-section .section-description {
+    margin-bottom: 30px;
+}
+
+.contact-form-card {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #e1e5df;
+    border-radius: 12px;
+    padding: 35px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.form-group label span {
+    color: #b3402f;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #26352f;
+    background-color: #f8f7f2;
+    border: 1px solid #cdd5cf;
+    border-radius: 6px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #8b958f;
+}
+
+.form-group textarea {
+    min-height: 140px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #216a4a;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(33, 106, 74, 0.2);
+}
+
+.textarea-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 6px;
+    color: #5c6962;
+    font-size: 13px;
+}
+
+/* Validation (script.js adds .input-invalid and aria-invalid) */
+.field-error {
+    display: block;
+    margin-top: 6px;
+    color: #b3402f;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.field-error:empty {
+    display: none;
+}
+
+.form-group input.input-invalid,
+.form-group select.input-invalid,
+.form-group textarea.input-invalid,
+.form-group input[aria-invalid="true"],
+.form-group select[aria-invalid="true"],
+.form-group textarea[aria-invalid="true"] {
+    border-color: #b3402f;
+    background-color: #fdf5f3;
+}
+
+.contact-submit {
+    width: 100%;
+    border: none;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.contact-submit:focus-visible {
+    outline: 3px solid #f3d58a;
+    outline-offset: 2px;
+}
+
+.privacy-note {
+    margin-top: 14px;
+    text-align: center;
+    color: #7a867f;
+    font-size: 13px;
+}
+
+.form-feedback {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.form-feedback[hidden] {
+    display: none;
+}
+
+.form-feedback.success {
+    background-color: #eef3ee;
+    border: 1px solid #b9d3c5;
+    color: #153b35;
+}
+
+.form-feedback.error {
+    background-color: #fdf5f3;
+    border: 1px solid #e6b8b0;
+    color: #b3402f;
+}
+
+/* Bottom call to action (reuses .cta, white background to alternate sections) */
+.contact-cta {
+    background-color: white;
+}
+
+/* Contact page - smaller screens */
+@media (max-width: 768px) {
+    .contact-hero {
+        padding: 45px 6% 30px;
+    }
+
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+
+    .contact-info-section,
+    .contact-form-section {
+        padding: 45px 6%;
+    }
+
+    .contact-form-card {
+        padding: 25px 20px;
+    }
+}
+
+.page-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.page-section h1,
+.events-section h1.page-title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.page-section .section-description {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-section a:not(.button) {
+    color: #216a4a;
+    font-weight: bold;
+}
+
+.alert {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.alert ul {
+    margin-left: 20px;
+}
+
+.alert-success {
+    background-color: #eef3ee;
+    border: 1px solid #b9d3c5;
+    color: #153b35;
+    font-weight: bold;
+}
+
+.alert-error {
+    background-color: #fdf5f3;
+    border: 1px solid #e6b8b0;
+    color: #b3402f;
+}
+
+button.button {
+    border: none;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button-small { 
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.button-danger {
+    background-color: #b3402f;
+}
+
+.button-danger:hover {
+    background-color: #8f3024;
+}
+
+.event-meta {
+    font-size: 14px;
+}
+
+.event-card form{
+    margin-top: 10px;
+}
+
+.admin-box {
+    max-width: 650px;
+    margin: 50px auto 0;
+}
+
+.admin-box h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.admin-table {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.hours-table td.wrap {
+    white-space: normal;
+    min-width: 220px;
+}
+
+.hours-table small {
+    font-weight: normal;
+    color: #5c6962;
+}
+
+.setup-list {
+    text-align: left;
+    padding-left: 22px;
+}
+
+.setup-list li {
+    margin-bottom: 8px;
+}
+
+input[type="hidden"] {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .page-section {
+        padding: 45px 6%;
+    }
+
+    .page-section h1,
+    .events-section h1.page-title {
+        font-size: 32px;
+    }
+}

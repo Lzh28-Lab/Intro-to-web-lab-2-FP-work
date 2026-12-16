@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the CampusConnect team for help with university events and registrations.">
+    <title>Contact Us | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">CampusConnect</a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.php">Events</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+            <a href="login.php">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <p class="tagline">WE'RE HERE TO HELP</p>
+            <h1>Let's Talk</h1>
+            <p class="contact-intro">
+                Have a question about a campus event, registration or payment?
+                Send us a message and our support team will be happy to help.
+            </p>
+        </section>
+
+        <section class="contact-info-section">
+            <p class="tagline">GET IN TOUCH</p>
+            <h2>How Can We Help?</h2>
+
+            <p class="section-description">
+                Reach us by email, drop by the Student Centre, or use the form below.
+            </p>
+
+            <div class="event-container">
+
+                <article class="event-card">
+                    <div class="event-icon" aria-hidden="true">✉️</div>
+                    <h3>Email Support</h3>
+                    <p>campusconnect@example.edu</p>
+                    <small>Sample contact details for this student project</small>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-icon" aria-hidden="true">🕒</div>
+                    <h3>Support Hours</h3>
+                    <p>Monday – Friday<br>9:00 AM – 5:00 PM</p>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-icon" aria-hidden="true">📍</div>
+                    <h3>Visit Us</h3>
+                    <p>Student Centre, Level 1<br>University Campus</p>
+                </article>
+
+            </div>
+
+            <div class="contact-tip">
+                <strong>Quick tip</strong>
+                <p>For event questions, include the event name and date in your message.</p>
+            </div>
+        </section>
+
+        <section class="contact-form-section" aria-labelledby="contact-form-heading">
+            <p class="tagline">CONTACT FORM</p>
+            <h2 id="contact-form-heading">Send Us a Message</h2>
+
+            <p class="section-description">
+                Fields marked with <span aria-hidden="true">*</span> are required.
+            </p>
+
+            <div class="contact-form-card">
+                <form id="contact-form" action="contact_submit.php" method="post" novalidate>
+                    <div class="form-group">
+                        <label for="student-name">Student name <span aria-hidden="true">*</span></label>
+                        <input
+                            type="text"
+                            id="student-name"
+                            name="studentName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="2"
+                            maxlength="80"
+                            required
+                            aria-describedby="name-error"
+                        >
+                        <small class="field-error" id="name-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-email">Email address <span aria-hidden="true">*</span></label>
+                        <input
+                            type="email"
+                            id="student-email"
+                            name="studentEmail"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            maxlength="120"
+                            required
+                            aria-describedby="email-error"
+                        >
+                        <small class="field-error" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="support-topic">Support topic <span aria-hidden="true">*</span></label>
+                        <select id="support-topic" name="supportTopic" required aria-describedby="topic-error">
+                            <option value="">Choose a topic</option>
+                            <option value="Event information">Event information</option>
+                            <option value="Registration help">Registration help</option>
+                            <option value="Fees and payments">Fees and payments</option>
+                            <option value="Participation requirements">Participation requirements</option>
+                            <option value="Venue and accessibility">Venue and accessibility</option>
+                            <option value="Volunteering and clubs">Volunteering and clubs</option>
+                            <option value="Other question">Other question</option>
+                        </select>
+                        <small class="field-error" id="topic-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="support-request">Your support request <span aria-hidden="true">*</span></label>
+                        <textarea
+                            id="support-request"
+                            name="supportRequest"
+                            rows="5"
+                            placeholder="Tell us how we can help..."
+                            minlength="10"
+                            maxlength="1000"
+                            required
+                            aria-describedby="request-help request-error"
+                        ></textarea>
+                        <div class="textarea-meta">
+                            <small id="request-help">Please write at least 10 characters.</small>
+                            <small id="character-count">0 / 1000</small>
+                        </div>
+                        <small class="field-error" id="request-error"></small>
+                    </div>
+
+                    <button type="submit" class="button contact-submit">Submit Message</button>
+                    <p class="privacy-note">Your message is saved securely and read only by the CampusConnect support team.</p>
+
+                    <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" tabindex="-1" hidden></div>
+                </form>
+            </div>
+        </section>
+
+        <section class="cta contact-cta">
+            <h2>Need More Information?</h2>
+            <p>
+                Explore our services to learn about event information,
+                registration and support hours.
+            </p>
+            <a href="services.html" class="button">
+                View Our Services
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>CampusConnect — University Event System</p>
+        <p>Making campus life more connected.</p>
+    </footer>
+
+</body>
+</html>
